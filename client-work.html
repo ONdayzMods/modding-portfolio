@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Client Work | O&N Modding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <div class="brand-cluster">
+          <a href="index.html" class="nav-home">Home</a>
+          <a href="https://discord.gg/xhawVmpf2x" class="nav-discord-invite" target="_blank" rel="noopener noreferrer"
+            >Discord</a
+          >
+          <a class="brand" href="index.html" aria-label="O&N Modding home"
+            ><img class="brand-logo" src="data/logo.png" alt="O&N Modding"
+          /></a>
+        </div>
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+        <nav class="nav-links">
+          <a href="showcase.html">Progress of Work</a>
+          <a href="mods.html">My Mods</a>
+          <a href="client-work.html" class="nav-current" aria-current="page">Client Work</a>
+          <a href="about.html">About</a>
+          <a href="discord-bot.html">Discord Bot</a>
+          <a href="bvb.html">BVB</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="section alt">
+        <div class="container">
+          <h2>Projects in Progress</h2>
+          <div class="timeline">
+            <article class="timeline-item timeline-item-with-logo">
+              <img
+                src="data/logo/logo.png"
+                alt="Xconquest logo"
+                class="client-project-logo"
+                width="96"
+                height="96"
+              />
+              <div class="timeline-item-body">
+                <div class="timeline-item-head">
+                  <h3>Xconquest</h3>
+                  <div class="client-progress-ui" aria-label="Project progress 90 percent">
+                    <div class="progress-pct">90%</div>
+                    <div class="progress-track">
+                      <div class="progress-fill" style="--p: 90%"></div>
+                    </div>
+                  </div>
+                </div>
+                <p>
+                  Spawn system — full scripted stack: flags, UI, level system, and supporting
+                  gameplay flow.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item timeline-item-with-logo">
+              <img
+                src="data/logo/refuge_nobg.png"
+                alt="The Refuge Quest logo"
+                class="client-project-logo"
+                width="96"
+                height="96"
+              />
+              <div class="timeline-item-body">
+                <div class="timeline-item-head">
+                  <h3>The Refuge Quest</h3>
+                  <div
+                    class="client-progress-ui client-progress-ui--full-plus"
+                    aria-label="Project progress 100 percent with follow-up scope"
+                  >
+                    <div class="progress-pct">100%</div>
+                    <div class="progress-track">
+                      <div class="progress-fill" style="--p: 100%"></div>
+                    </div>
+                    <p class="progress-note">
+                      Core build shipped — client requested extra features; follow-up work in
+                      progress.
+                    </p>
+                  </div>
+                </div>
+                <p>
+                  Key card system, radio system, dynamic mapping, and more — full quest-side feature
+                  stack for the server.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Custom Mods Gallery</h2>
+          </div>
+          <div class="client-gallery">
+            <article class="project-card" data-rotate-ms="5000">
+              <div class="project-media">
+                <img class="project-image active" src="data/vr80-1.png" alt="VR80 custom mod variant 1" />
+                <img class="project-image" src="data/vr80-2.png" alt="VR80 custom mod variant 2" />
+              </div>
+              <div class="project-info">
+                <h3>VR80</h3>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img class="project-image active" src="data/4weapon.png" alt="4 weapon custom pack" />
+              </div>
+              <div class="project-info">
+                <h3>4 Weapon Pack</h3>
+              </div>
+            </article>
+
+            <article class="project-card" data-rotate-ms="5000">
+              <div class="project-media">
+                <img class="project-image active" src="data/crashout1.png" alt="Crashout mod screenshot 1" />
+                <img class="project-image" src="data/crashout2.png" alt="Crashout mod screenshot 2" />
+              </div>
+              <div class="project-info">
+                <h3>Crashout</h3>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img class="project-image active" src="data/door.png" alt="Custom door system mod" />
+              </div>
+              <div class="project-info">
+                <h3>Door System</h3>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img class="project-image active" src="data/Frostbite-report.png" alt="Frostbite report mod interface" />
+              </div>
+              <div class="project-info">
+                <h3>Frostbite Report</h3>
+              </div>
+            </article>
+
+            <article class="project-card" data-rotate-ms="5000">
+              <div class="project-media">
+                <img class="project-image active" src="data/l85-1.png" alt="L85 custom mod screenshot 1" />
+                <img class="project-image" src="data/L85-2.png" alt="L85 custom mod screenshot 2" />
+                <img class="project-image" src="data/l85-3.png" alt="L85 custom mod screenshot 3" />
+              </div>
+              <div class="project-info">
+                <h3>L85</h3>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img class="project-image active" src="data/palisade.png" alt="Palisade custom build mod" />
+              </div>
+              <div class="project-info">
+                <h3>Palisade</h3>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img class="project-image active" src="data/scopeselector.png" alt="Scope selector mod UI" />
+              </div>
+              <div class="project-info">
+                <h3>Scope Selector</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><div class="container footer-wrap"><p>© 2026 O&N Modding</p><a href="index.html">Back to home</a></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

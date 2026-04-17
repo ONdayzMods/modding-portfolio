@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BVB | O&N Modding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bvb-page">
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <div class="brand-cluster">
+          <a href="index.html" class="nav-home">Home</a>
+          <a
+            href="https://discord.gg/xhawVmpf2x"
+            class="nav-discord-invite"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Discord</a
+          >
+          <a class="brand" href="index.html" aria-label="O&N Modding home"
+            ><img class="brand-logo" src="data/logo.png" alt="O&N Modding"
+          /></a>
+        </div>
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+        <nav class="nav-links">
+          <a href="showcase.html">Progress of Work</a>
+          <a href="mods.html">My Mods</a>
+          <a href="client-work.html">Client Work</a>
+          <a href="about.html">About</a>
+          <a href="discord-bot.html">Discord Bot</a>
+          <a href="bvb.html" class="nav-current" aria-current="page">BVB</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="section bvb-intro">
+        <div class="container">
+          <div class="bvb-logo-wrap">
+            <img src="data/bvb/logobvb.png" alt="BVB logo" class="bvb-page-logo" />
+          </div>
+          <div class="bvb-progress-block" aria-label="BVB build progress 50 percent">
+            <p class="bvb-progress-caption">Build progress</p>
+            <div class="client-progress-ui bvb-progress-meter">
+              <div class="progress-pct">50%</div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--p: 50%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="client-gallery bvb-gallery">
+            <article class="project-card" data-rotate-ms="5000">
+              <div class="project-media">
+                <img
+                  class="project-image active"
+                  src="data/bvb/palisade1.png"
+                  alt="BVB palisade preview 1"
+                />
+                <img class="project-image" src="data/bvb/palisade2.png" alt="BVB palisade preview 2" />
+                <img class="project-image" src="data/bvb/palisade3.png" alt="BVB palisade preview 3" />
+              </div>
+              <div class="project-info"><h3>Palisade</h3></div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img
+                  class="project-image active"
+                  src="data/bvb/gate.png"
+                  alt="BVB gate preview"
+                />
+              </div>
+              <div class="project-info"><h3>Gate</h3></div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img
+                  class="project-image active"
+                  src="data/bvb/window.png"
+                  alt="BVB window preview"
+                />
+              </div>
+              <div class="project-info"><h3>Window</h3></div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-wrap">
+        <p>© 2026 O&N Modding</p>
+        <a href="index.html">Back to home</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | O&N Modding</title>
+    <meta
+      name="description"
+      content="Project inquiries for O&N Modding — submit scope, budget, and Discord. Pricing and delivery info."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="contact-page">
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <div class="brand-cluster">
+          <a href="index.html" class="nav-home">Home</a>
+          <a href="https://discord.gg/xhawVmpf2x" class="nav-discord-invite" target="_blank" rel="noopener noreferrer"
+            >Discord</a
+          >
+          <a class="brand" href="index.html" aria-label="O&N Modding home"
+            ><img class="brand-logo" src="data/logo.png" alt="O&N Modding"
+          /></a>
+        </div>
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+        <nav class="nav-links">
+          <a href="showcase.html">Progress of Work</a>
+          <a href="mods.html">My Mods</a>
+          <a href="client-work.html">Client Work</a>
+          <a href="about.html">About</a>
+          <a href="discord-bot.html">Discord Bot</a>
+          <a href="bvb.html">BVB</a>
+          <a href="contact.html" class="nav-current" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section contact-inquiry">
+        <div class="container-narrow">
+          <header class="inquiry-hero">
+            <h1>Ready to start your project?</h1>
+            <div class="inquiry-accent-line" aria-hidden="true"></div>
+            <p class="lead">
+              Send the details below. Submissions are posted to our Discord so we can reply and follow up with you there.
+            </p>
+          </header>
+
+          <div class="inquiry-card fade-in">
+            <form id="inquiry-form" class="inquiry-form">
+              <div class="field">
+                <label for="project-name">Project name</label>
+                <input
+                  id="project-name"
+                  name="project_name"
+                  type="text"
+                  required
+                  maxlength="120"
+                  autocomplete="off"
+                  placeholder="Short title for your request"
+                />
+              </div>
+
+              <div class="field">
+                <label for="project-desc">Project description</label>
+                <textarea
+                  id="project-desc"
+                  name="project_description"
+                  required
+                  maxlength="4000"
+                  placeholder="What you need, references, deadline if any…"
+                ></textarea>
+              </div>
+
+              <div class="field">
+                <label for="category">Category</label>
+                <select id="category" name="category" required>
+                  <option value="" disabled selected>Select a category</option>
+                  <option value="script">Script</option>
+                  <option value="importation">Importation</option>
+                  <option value="3D modelling">3D modelling</option>
+                  <option value="Discord bot">Discord bot</option>
+                  <option value="server creation">Server creation</option>
+                  <option value="Website">Website</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="budget">Budget (€)</label>
+                <input
+                  id="budget"
+                  name="budget"
+                  type="text"
+                  inputmode="decimal"
+                  required
+                  maxlength="64"
+                  placeholder="e.g. 150 or 200–400"
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="field">
+                <label for="discord-user">Discord username</label>
+                <input
+                  id="discord-user"
+                  name="discord_username"
+                  type="text"
+                  required
+                  maxlength="80"
+                  autocomplete="off"
+                  placeholder="e.g. username or username#1234"
+                />
+              </div>
+
+              <button type="submit" class="inquiry-submit" id="inquiry-submit">Submit request</button>
+              <p class="inquiry-status" id="inquiry-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="inquiry-fallback" id="inquiry-fallback">
+              <p>
+                The browser could not reach Discord directly (this sometimes happens from static sites). Copy the block
+                below and paste it in our Discord, or use the email button.
+              </p>
+              <pre id="inquiry-fallback-pre"></pre>
+              <div class="inquiry-fallback-actions">
+                <button type="button" class="btn" id="inquiry-copy">Copy message</button>
+                <a class="btn btn-ghost" id="inquiry-mailto" href="#">Email instead</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-accordions">
+          <details class="inquiry-accordion fade-in">
+            <summary>Pricing &amp; payment</summary>
+            <div class="inquiry-accordion-body">
+              <p>
+                <strong>Your budget is yours to set.</strong> Tell me what you are comfortable investing in this
+                project — I am not here to slap a €1,000 invoice on a tiny mod or a quick tweak. We align on scope and
+                price honestly before anything is locked in.
+              </p>
+              <h3>Payment methods</h3>
+              <p>
+                <strong>PayPal:</strong> 50% upfront when we agree on the plan and scope, 50% when the work is delivered
+                and you are satisfied with the handover.
+              </p>
+            </div>
+          </details>
+
+          <details class="inquiry-accordion fade-in">
+            <summary>Delivery &amp; support</summary>
+            <div class="inquiry-accordion-body">
+              <ul>
+                <li>All source code and project files delivered in a clean archive (zip).</li>
+                <li>Complete documentation so you can maintain or extend the work.</li>
+                <li>Setup and deployment guides where relevant for your server or stack.</li>
+                <li>Free bug fixes for issues tied to the delivered scope (reasonable turnaround).</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-wrap">
+        <p>© 2026 O&N Modding</p>
+        <a href="index.html">Back to home</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
