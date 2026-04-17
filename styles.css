@@ -39,6 +39,15 @@ a {
   margin: 0 auto;
 }
 
+/* Top bar uses full viewport width so left cluster / right links sit near the edges */
+.topbar .container.nav-wrap {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-inline: clamp(0.75rem, 4vw, 2.5rem);
+  box-sizing: border-box;
+}
+
 .topbar {
   position: sticky;
   top: 0;
@@ -1227,6 +1236,10 @@ h1 {
     padding: 0.45rem;
   }
 
+  .topbar .container.nav-wrap {
+    padding-inline: clamp(0.5rem, 3vw, 1.25rem);
+  }
+
   .nav-wrap {
     height: 52px;
     min-height: 52px;
@@ -1247,7 +1260,7 @@ h1 {
   .nav-links {
     position: absolute;
     top: 62px;
-    right: 4%;
+    right: clamp(0.5rem, 3vw, 1.25rem);
     flex-direction: column;
     border: 1px solid var(--border);
     background: #101729;
