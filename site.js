@@ -7,10 +7,25 @@ document.addEventListener('click',e=>{
  film.hidden=!trailer;photo.hidden=!shot
  if(shot){const img=shot.querySelector('img');photo.src=img.src;photo.alt=img.alt;photo.className=img.alt==='Island map'?'map':''}
  box.showModal()
- if(trailer){film.src=film.dataset.src;film.play().catch(()=>{})}
+ if(trailer){
+  film.hidden=true
+  const panel=document.createElement('section')
+  panel.className='youtube'
+  panel.innerHTML=`<iframe title="Greyhaven official Trailer" src="https://www.youtube-nocookie.com/embed/GCsCD4yiF3Q?autoplay=1&amp;playsinline=1&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <div><a href="https://www.youtube.com/watch?v=GCsCD4yiF3Q" target="_blank" rel="noopener">Watch on YouTube ↗</a><button type="button">Use site player</button></div>`
+  panel.querySelector('button').onclick=event=>{
+   event.stopPropagation()
+   panel.remove()
+   film.hidden=false
+   film.src=film.dataset.src
+   film.play().catch(()=>{})
+   film.focus()
+  }
+  box.append(panel)
+ }
 })
 box.onclick=e=>{if(e.target===box||e.target.closest('button'))box.close()}
-box.onclose=()=>{film.pause();film.removeAttribute('src');film.load()}
+box.onclose=()=>{box.querySelector('.youtube')?.remove();film.pause();film.removeAttribute('src');film.load()}
 const controls=$('.controls')
 if(controls){
  const original=$('.words').innerHTML
