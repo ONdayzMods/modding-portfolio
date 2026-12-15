@@ -82,3 +82,7 @@ footer .brand img{width:184px}
 .youtube a{color:var(--accent)}
 dialog .youtube button{position:static;font:inherit;color:var(--paper)}
 .youtube a:hover,.youtube button:hover{text-decoration:underline}
+
+.catalog .upcoming div{position:relative}
+.catalog .upcoming b{position:absolute;bottom:10px;left:10px;padding:7px 10px;background:var(--accent);color:#10110f;border-radius:3px;font-size:12px;line-height:1.2;text-transform:uppercase;letter-spacing:.07em}
+.catalog .upcoming:hover img{transform:none}
